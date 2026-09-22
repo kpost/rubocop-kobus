@@ -1,11 +1,11 @@
 PATH
   remote: .
   specs:
-    rubocop-kobus (0.9.1)
-      rubocop (~> 1.56)
-      rubocop-performance (~> 1.18)
-      rubocop-rspec (>= 2.23, < 4.0)
-      rubocop-shopify (~> 2.14)
+    rubocop-kobus (0.9.7)
+      rubocop (>= 1.91)
+      rubocop-performance (>= 1.27)
+      rubocop-rspec (>= 3.10.2, < 4.0)
+      rubocop-shopify (~> 3.1.0)
 
 GEM
   remote: https://rubygems.org/
@@ -19,6 +19,7 @@ GEM
       ast (~> 2.4.1)
       racc
     prism (2.1.0)
+    prism (2.1.0-arm64-darwin)
     racc (1.8.1)
     rainbow (3.1.1)
     regexp_parser (2.13.4)
@@ -46,8 +47,9 @@ GEM
       lint_roller (~> 1.1)
       regexp_parser (>= 2.0)
       rubocop (~> 1.86, >= 1.86.2)
-    rubocop-shopify (2.16.0)
-      rubocop (~> 1.62)
+    rubocop-shopify (3.1.0)
+      lint_roller
+      rubocop (~> 1.89)
     ruby-progressbar (1.13.0)
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
@@ -57,10 +59,11 @@ PLATFORMS
   arm64-darwin-22
   arm64-darwin-23
   arm64-darwin-24
+  arm64-darwin-25
   x86_64-linux
 
 DEPENDENCIES
   rubocop-kobus!
 
 BUNDLED WITH
-   2.6.3
+  4.0.19

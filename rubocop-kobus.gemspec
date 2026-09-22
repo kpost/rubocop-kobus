@@ -14,8 +14,8 @@ Gem::Specification.new do |spec|
 
   spec.files = ["rubocop.yml", "LICENSE.txt"]
 
-  spec.add_dependency("rubocop", "~> 1.56")
-  spec.add_dependency("rubocop-performance", "~> 1.18")
-  spec.add_dependency("rubocop-rspec", ">= 2.23", "< 4.0")
-  spec.add_dependency("rubocop-shopify", "~> 2.14")
+  spec.add_dependency("rubocop", ">= 1.91")
+  spec.add_dependency("rubocop-performance", ">= 1.27")
+  spec.add_dependency("rubocop-rspec", ">= 3.10.2", "< 4.0")
+  spec.add_dependency("rubocop-shopify", "~> 3.1.0")
 end
